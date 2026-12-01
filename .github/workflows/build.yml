@@ -1,13 +1,11 @@
-name: Build ZMK firmware
+name: Cornix Desk OS UART TX PoC
 on:
   workflow_dispatch:
   push:
-    paths:
-      - "boards/*"
-      - "config/*"
-    tags-ignore:
-      - "*"
-
+    branches: [deskos-poc05-uart-tx]
+    paths: ['deskos/**', 'boards/**', 'config/**', 'zephyr/**', 'CMakeLists.txt', 'build.yaml', '.github/workflows/build.yml']
+permissions:
+  contents: read
 jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@4de313367288aad5aeaa1243890e40dc813f7008

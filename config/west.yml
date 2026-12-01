@@ -15,22 +15,19 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: main
-      clone-depth: 1
+      revision: 4de313367288aad5aeaa1243890e40dc813f7008
       import:
         file: app/west.yml
     - name: zmk-helpers
       remote: urob
-      revision: main
-      clone-depth: 1
+      revision: 7bcba18fc8df27303eb92a435d33ea870cc51f98
     #- name: zmk-rgbled-widget
     #  remote: hitsmaxft
     #  revision: main
     #  clone-depth: 1
     - name: zmk-dongle-display
       remote: K-youngjae
-      revision: main
-      clone-depth: 1
+      revision: 327ecf5709b54e5b65a4b9995f52f56411857596
     #- name: zmk-dongle-screen
     #  remote: janpfischer
     #  revision: main
