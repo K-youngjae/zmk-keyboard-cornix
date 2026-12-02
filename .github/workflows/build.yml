@@ -1,8 +1,8 @@
-name: Cornix Desk OS UART TX PoC
+name: Cornix Desk OS XIAO headless PoC
 on:
   workflow_dispatch:
   push:
-    branches: [deskos-poc05-uart-tx]
+    branches: [deskos-xiao-poc]
     paths: ['deskos/**', 'boards/**', 'config/**', 'zephyr/**', 'CMakeLists.txt', 'build.yaml', '.github/workflows/build.yml']
 permissions:
   contents: read
