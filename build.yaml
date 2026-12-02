@@ -1,7 +1,7 @@
 ---
 include:
-  - board: xiao_ble//zmk
+  - board: nice_nano//zmk
     shield: cornix_dongle_adapter
     snippet: studio-rpc-usb-uart nrf52840-nosd
-    artifact-name: cornix_deskos_xiao_uart_tx_poc
+    artifact-name: cornix_deskos_nicenano_headless_uart_tx_poc
     cmake-args: -DCONFIG_ZMK_SLEEP=n -DCONFIG_ZMK_IDLE_TIMEOUT=300000 -DCONFIG_ZMK_DISPLAY=n

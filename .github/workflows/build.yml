@@ -1,8 +1,8 @@
-name: Cornix Desk OS XIAO headless PoC
+name: Cornix Desk OS nice!nano headless PoC
 on:
   workflow_dispatch:
   push:
-    branches: [deskos-xiao-poc]
+    branches: [deskos-nicenano-headless-poc]
     paths: ['deskos/**', 'boards/**', 'config/**', 'zephyr/**', 'CMakeLists.txt', 'build.yaml', '.github/workflows/build.yml']
 permissions:
   contents: read

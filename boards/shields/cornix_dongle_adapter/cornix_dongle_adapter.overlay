@@ -1,13 +1,13 @@
 #include "../../jzf/cornix/cornix_dongle_common.dtsi"
 //vim: set ft=dts:
 
-/* PoC only: physical UART0 TX P1.11 (XIAO D6), no receive pin. */
+/* PoC only: physical UART0 TX P0.06 (nice!nano D1), no receive pin. */
 &pinctrl {
     deskos_uart_tx_default: deskos_uart_tx_default {
-        group1 { psels = <NRF_PSEL(UART_TX, 1, 11)>; };
+        group1 { psels = <NRF_PSEL(UART_TX, 0, 6)>; };
     };
     deskos_uart_tx_sleep: deskos_uart_tx_sleep {
-        group1 { psels = <NRF_PSEL(UART_TX, 1, 11)>; low-power-enable; };
+        group1 { psels = <NRF_PSEL(UART_TX, 0, 6)>; low-power-enable; };
     };
 };
 &uart0 {
@@ -18,5 +18,5 @@
     pinctrl-names = "default", "sleep";
 };
 
-/* BLE only. The upstream XIAO board enables this device node by default. */
+/* BLE only. Keep the same disabled non-BLE radio node as the XIAO comparison. */
 &ieee802154 { status = "disabled"; };
